@@ -1,0 +1,219 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+.div1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    position: sticky;
+    top: 0%;
+    z-index: 100;
+    background:linear-gradient(red,blue)
+}
+h3{
+    font-size: 25px;
+}
+.section1{
+    /* border: 2px solid red; */
+    /* height: 1500px; */
+    display: grid;
+    column-gap: 5px;
+    row-gap: 15px;
+    grid-template-areas: 
+    "header header header header"
+    "section1 section1 section1 section1"
+    "section2 section3 section4 section5"
+    "section6 section7 section8 section9"
+    "section10 section10 section10 section10"
+    "footer1 footer2 footer3 footer3"
+    "footer4 footer4 footer4 footer4"
+    ;
+}
+
+.div1{
+    height: 50px;
+    grid-area: header;
+}
+.text1{
+    font-size: 70px;
+}
+.text2{
+    font-size: 40px;
+}
+.btn3{
+   background-color: black;
+   width: 120px;
+   margin-left: 10px;
+}
+
+.text1,.text2{
+    padding-left: 10px;
+}
+.div2{
+    height: 800px;
+    grid-area: section1;
+    background-image: url("https://www.w3schools.com/w3images/jeans.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;   
+}
+.div3{
+    height: 400px;
+    grid-area: section2;
+    background-image: url("https://www.w3schools.com/w3images/jeans1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.div4{
+    height: 400px;
+    grid-area: section3;
+    background-image: url("https://www.w3schools.com/w3images/jeans2.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.div5{
+    height: 400px;
+    grid-area: section4;
+    background-image: url("https://www.w3schools.com/w3images/jeans3.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.div6{
+    height: 400px;
+    grid-area: section5;
+    background-image: url("https://www.w3schools.com/w3images/jeans4.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.div7{
+    height: 400px;
+    grid-area: section6;
+    background-image: url("https://www.w3schools.com/w3images/jeans2.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.div8{
+    height: 400px;
+    grid-area: section7;
+     background-image: url("https://www.w3schools.com/w3images/jeans3.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.div9{
+    height: 400px;
+    grid-area: section8;
+     background-image: url("https://www.w3schools.com/w3images/jeans4.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.div10{
+    height: 400px;
+    grid-area: section9;
+     background-image: url("https://www.w3schools.com/w3images/jeans1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.div11{
+    height: 300px;
+    grid-area: section10;
+    background-color: black;
+}
+.p1{
+    font-size: 30px;
+}
+p{
+    color: white;
+}
+.input1{
+    height: 40px;
+    width: 97%;
+    outline: none;
+}
+button{
+    height: 40px;
+    width: 90px;
+    cursor: pointer;
+    background-color: #f44336;
+    color: white;
+    border: none;
+}
+.btn1:hover{
+    color: black;
+    background-color: grey;
+}
+.p1,.p2,input,.btn1{
+    margin-left: 15px;
+}
+.div12{
+    height: 380px;
+    grid-area: footer1;
+}
+.div13{
+
+    grid-area: footer2;
+}
+.div14{
+    grid-area: footer3;
+}
+.div15{
+    height: 70px;
+    grid-area: footer4;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.link2:visited{
+    color: white;
+}
+.p3{
+   font-size: 20px; 
+}
+.p4{
+    color: black;
+    font-size: 22px;
+}
+.p5{
+    color: black;
+}
+.input1{
+    width: 70%;
+}
+.btn2{
+    margin-left: 15px;
+    width: 70%;
+    background-color: black;
+    color: white;
+}.input1:focus{
+    border-color: black;
+}
+.p5,.p4{
+    padding-left: 10px;
+}
+a{
+    color: black;
+
+}
+.div13{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.link,.company{
+    line-height: 30px;
+}
+.div14{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+}
+.company{
+    color: black;
+}
+.div12,.div13,.div14{
+    background-color: darkgrey;
+}
